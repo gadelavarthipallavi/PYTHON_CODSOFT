@@ -1,0 +1,10 @@
+[
+    {
+        "title": "Buy groceries",
+        "done": false
+    },
+    {
+        "title": "Finish homework",
+        "done": true
+    }
+]
